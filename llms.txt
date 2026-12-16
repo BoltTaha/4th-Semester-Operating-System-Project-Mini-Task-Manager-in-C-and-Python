@@ -1,0 +1,14 @@
+# Mini Task Manager
+
+> Operating systems course project with a C process-monitoring backend and Python/Tkinter GUI for CPU, memory, process and thread information.
+
+The README covers the Linux environment and project setup.
+
+## Project sources
+- [Repository README](https://github.com/BoltTaha/4th-Semester-Operating-System-Project-Mini-Task-Manager-in-C-and-Python#readme)
+
+## Author and portfolio
+- [Muhammad Taha (BoltTaha)](https://github.com/BoltTaha): Computer Vision & Video Intelligence Engineer.
+- [Portfolio and professional links](https://muhammadtaha.app/)
+- [Portfolio text index](https://muhammadtaha.app/llms.txt)
+- [Public repository index](https://github.com/BoltTaha/BoltTaha/blob/main/llms.txt)
